@@ -1,0 +1,1 @@
+{"version":3,"file":"QueryParser.js","sourceRoot":"","sources":["../../src/parser/QueryParser.ts"],"names":[],"mappings":";;;AAEA;;;GAGG;AACH,MAAa,WAAW;IACtB;;;;OAIG;IACH,UAAU,CAAC,KAAa;QACtB,mDAAmD;QACnD,OAAO;YACL,QAAQ,EAAE,EAAE;YACZ,aAAa,EAAE,KAAK;YACpB,SAAS,EAAE,SAAS;SACrB,CAAC;IACJ,CAAC;CACF;AAdD,kCAcC"}

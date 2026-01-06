@@ -1,0 +1,1 @@
+{"version":3,"file":"ComparisonEngine.d.ts","sourceRoot":"","sources":["../../src/comparison/ComparisonEngine.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,eAAe,EAAE,gBAAgB,EAAE,WAAW,EAAE,MAAM,UAAU,CAAC;AAE1E;;;GAGG;AACH,qBAAa,gBAAgB;IAC3B;;;;;OAKG;IACH,kBAAkB,CAAC,KAAK,EAAE,WAAW,EAAE,YAAY,EAAE,eAAe,EAAE,GAAG,gBAAgB;IAWzF;;;;;OAKG;IACH,OAAO,CAAC,mBAAmB;CAI5B"}

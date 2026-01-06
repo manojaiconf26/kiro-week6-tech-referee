@@ -1,0 +1,1 @@
+{"version":3,"file":"OutputFormatter.d.ts","sourceRoot":"","sources":["../../src/output/OutputFormatter.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,gBAAgB,EAAE,eAAe,EAAE,MAAM,UAAU,CAAC;AAE7D;;;GAGG;AACH,qBAAa,eAAe;IAC1B;;;;OAIG;IACH,gBAAgB,CAAC,MAAM,EAAE,gBAAgB,GAAG,MAAM;IAKlD;;;;OAIG;IACH,WAAW,CAAC,KAAK,EAAE,eAAe,GAAG,MAAM;IAK3C;;;;OAIG;IACH,OAAO,CAAC,WAAW;CAIpB"}
