@@ -211,6 +211,8 @@ Goodbye! 👋
 - **Exploration**: Test different query formats quickly
 - **Help access**: Built-in help command for reference
 
+
+
 ## Error Handling Examples
 
 ### Unknown Technology Errors
